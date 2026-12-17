@@ -97,7 +97,7 @@ RUN git clone https://github.com/DiegoPino/BWFMetaEdit \
     
 
 #FROM php:8.4-fpm-alpine3.23
-FROM php:8.4.28-fpm-alpine3.23
+FROM php:8.4.29-fpm-alpine3.25
 # install the PHP extensions we need
 # postgresql-dev is needed for https://bugs.alpinelinux.org/issues/3642
 
